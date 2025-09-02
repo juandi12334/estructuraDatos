@@ -4,6 +4,9 @@ public class Directorio {
 
 	private Persona[] personas;
 	private int contador;
+
+	public Directorio() {
+	}
 	
 	public Directorio(int cantidad) {
 		personas = new Persona[cantidad];
@@ -19,34 +22,34 @@ public class Directorio {
 		personas[contador] = p;
 		contador++;
 		
-		// Eventualmente se generará un error en este método
-		// Alguno puede decirme cuál error?
-		// Alguno puede decirme cómo solucionarlo?
+		// Eventualmente se generarï¿½ un error en este mï¿½todo
+		// Alguno puede decirme cuï¿½l error?
+		// Alguno puede decirme cï¿½mo solucionarlo?
 	}
 	
 	/**
 	 * Imprime en la consola el nombre y telefono de la persona
-	 * registrada en la posición indicada.
-	 * @param posicion valor entero con la posición del arreglo
+	 * registrada en la posiciï¿½n indicada.
+	 * @param posicion valor entero con la posiciï¿½n del arreglo
 	 */
 	public void imprimirPersonaEnPosicion(int posicion) {
-		// Sacar la persona de la posición indicada
+		// Sacar la persona de la posiciï¿½n indicada
 		
 		// Imprimir por consola el nombre y telefono
 	}
 	
 	/**
 	 * Imprime en la consola el nombre de la persona
-	 * con el número de teléfono indicado como parámetro.
-	 * @param telefono valor entero con el número de teléfono
+	 * con el nï¿½mero de telï¿½fono indicado como parï¿½metro.
+	 * @param telefono valor entero con el nï¿½mero de telï¿½fono
 	 */
 	public void imprimirPersonaPorTelefono(int telefono) {
 		
 	}
 	
 	/**
-	 * Imprime en la consola el teléfono de la persona
-	 * con el nombre indicado como parámetro.
+	 * Imprime en la consola el telï¿½fono de la persona
+	 * con el nombre indicado como parï¿½metro.
 	 * @param nombre 
 	 */
 	public void imprimirPersonaPorNombre(String nombre) {
@@ -54,14 +57,14 @@ public class Directorio {
 	}
 	
 	/**
-	 * Elimina a la persona que se encuentra en la posición determinada
+	 * Elimina a la persona que se encuentra en la posiciï¿½n determinada
 	 * @param posicion
 	 */
 	public void eliminarPersona(int posicion) {
 		
-		// ¿Qué problema podría presentarse en este método?
+		// ï¿½Quï¿½ problema podrï¿½a presentarse en este mï¿½todo?
 		
-		// ¿Cómo puede solucionarlo?
+		// ï¿½Cï¿½mo puede solucionarlo?
 		
 	}
 	
